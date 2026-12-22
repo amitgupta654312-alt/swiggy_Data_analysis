@@ -1,30 +1,39 @@
+# Swiggy Sales Analysis Dashboard
 
-# 📊 Swiggy Sales Analysis Dashboard
+An interactive sales analysis dashboard built in **Microsoft Excel** to explore Swiggy order performance, sales trends, customer ratings, food types, and geographic performance.
 
-## 📌 Project Overview
+## Dashboard Preview
 
-This project is an interactive **Swiggy Sales Analysis Dashboard** created using Microsoft Excel.
+![Swiggy Sales Analysis Dashboard](./Screenshot%202026-12-22%20220703.png)
 
-The dashboard provides insights into sales performance, customer ratings, orders, food categories, and state-wise sales distribution.
+## Project Files
 
-The main objective is to transform raw sales data into meaningful business insights using Excel.
+| File | Description |
+|---|---|
+| [swigydashboardg.xlsx](./swigydashboardg.xlsx) | Excel workbook containing the dashboard |
+| [Dashboard screenshot](./Screenshot%202026-12-22%20220703.png) | Preview image of the dashboard |
 
-## 🛠️ Tools & Technologies
+## Tools and Techniques
 
 - Microsoft Excel
-- Pivot Tables
-- Pivot Charts
-- Slicers
-- Data Analysis
-- Data Visualization
+- Pivot Tables and Pivot Charts
+- Slicers and interactive filtering
+- Data analysis and visualization
 
-## 📈 Dashboard Preview
+## Dashboard Highlights
 
-![Swiggy Dashboard](dashboard.png)
+- Monthly, daily, and weekly sales trends
+- Sales comparison by food type (Veg and Non-Veg)
+- State-wise sales distribution
+- Quarterly performance
+- Top 5 cities by sales
+- Interactive filters for month, category, and restaurant
 
-## 📊 Key Performance Indicators (KPIs)
+## Key Metrics
 
-| KPI | Value |
+The dashboard currently displays the following headline metrics:
+
+| Metric | Displayed value |
 |---|---:|
 | Total Sales | ₹53.01M |
 | Average Rating | 4.34 |
@@ -32,64 +41,27 @@ The main objective is to transform raw sales data into meaningful business insig
 | Ratings Count | 5.59M |
 | Total Orders | 197.43K |
 
-## 📌 Dashboard Features
+*These values are reproduced from the dashboard's existing project summary. Please refer to the Excel workbook for the underlying calculations and filter-specific results.*
 
-### 1. Monthly Sales Trend
-Analyzes monthly sales performance.
+## How to Use
 
-### 2. Daily Sales Trend
-Displays sales performance across different days of the week.
+1. Open [swigydashboardg.xlsx](./swigydashboardg.xlsx) in Microsoft Excel.
+2. Go to the Dashboard sheet.
+3. Use the available slicers and filters to explore the data.
+4. Review the charts and key metrics to understand sales performance.
 
-### 3. Weekly Sales Trend
-Shows weekly sales patterns.
+## Project Objectives
 
-### 4. Sales by Food Type
-Compares Veg and Non-Veg sales.
+- Understand sales and order trends.
+- Compare performance across food types, cities, and states.
+- Explore customer rating patterns.
+- Present business data in an interactive dashboard.
 
-### 5. Sales by State
-Visualizes state-wise sales distribution across India.
+## Author
 
-### 6. Quarterly Performance
-Analyzes quarterly sales, ratings, and total orders.
-
-### 7. Top 5 Cities by Sales
-Identifies the top-performing cities based on sales.
-
-### 8. Interactive Filters
-Allows users to filter dashboard data by:
-- Month
-- Category
-- Restaurant Name
-
-## 🎯 Project Objectives
-
-- Analyze Swiggy sales performance.
-- Understand customer ratings and order trends.
-- Identify top-performing cities and states.
-- Compare Veg and Non-Veg sales.
-- Build an interactive Excel dashboard.
-- Present business insights through visualizations.
-
-## 💡 Key Insights
-
-- Total Sales: ₹53.01M
-- Average Customer Rating: 4.34
-- Average Order Value: ₹268.51
-- Total Orders: 197.43K
-- Ratings Count: 5.59M
-
-## 🚀 How to Use
-
-1. Download or clone this repository.
-2. Open the Excel workbook.
-3. Navigate to the Dashboard sheet.
-4. Use interactive filters to explore sales performance.
-5. Analyze the visualizations and KPIs.
-
-## 👩‍💻 Author
-
+**Amit Gupta**  
 Aspiring Data Analyst
 
 ---
 
-⭐ If you find this project useful, don't forget to star this repository!
+If you find this project useful, feel free to star the repository.
